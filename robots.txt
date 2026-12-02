@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://aupply-extension.github.io/sitemap.xml
